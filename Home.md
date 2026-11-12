@@ -1,2 +1,4 @@
 Welcome to the school wiki!
-[text](url)https://github.com/hyyeyu/school/wiki/Getting-Started
+
+
+[Getting-Started](https://github.com/hyyeyu/school/wiki/Getting-Started)
